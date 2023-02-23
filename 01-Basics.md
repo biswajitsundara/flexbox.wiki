@@ -27,8 +27,8 @@ Add the below style at the header section.
         }
         .flex-container{
             display:flex;
-            width: 900px;
-            height: 500px;
+            margin: 10px;
+            padding: 30px;
             border:5px solid rgb(90, 82, 82);
         }
 </style>
@@ -50,3 +50,8 @@ The flex box has 2 axis
 * The starting point is called `start` and ending point is called `end` for both the axis
 * E.g main start, main end, cross start, cross end.
 * The width of the axis is called `size` e.g main axis size
+
+Note: 
+* Never set height & width of the parent container
+* Set the margin & padding instead.
+* The children element can have height & width.
