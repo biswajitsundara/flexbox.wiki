@@ -1,4 +1,4 @@
-Justify content positions the elements on `main axis` or X axis.
+Justify content positions the elements on `main axis` (default left to right X axis)
 
 ## Example
 ```html
