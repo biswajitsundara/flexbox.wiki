@@ -92,3 +92,5 @@ cross  |       A B C
 ## Note
 * We can combine with flex-direction, wrap, reverse etc
 * Remember it will position the elements which ever is the main axis.
+* When `flex-direction: row` or default, then the justify-content will be from left to right
+* However `flex-direction: column` the axis will be interchanged and the justify-content will be from top to bottom
