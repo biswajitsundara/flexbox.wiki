@@ -52,6 +52,6 @@ The flex box has 2 axis
 * The width of the axis is called `size` e.g main axis size
 
 Note: 
-* Never set height & width of the parent container
-* Set the margin & padding instead.
+* Never set width of the parent container, instead set `max-width`
+* Prefer to Set the margin & padding.
 * The children element can have height & width.
