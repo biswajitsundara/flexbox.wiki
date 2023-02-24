@@ -1,4 +1,4 @@
-Align items position our elements in the cross axis (Y axis)
+Align items position our elements in the cross axis (default is top to bottom, Y axis)
 
 ## Start
 This is the default value and it starts from the top
@@ -69,3 +69,5 @@ This is the default value and it starts from the top
 ## Note
 * We can combine with flex direction, wrap, reverse etc
 * Remember whatever we set, it will position the elements on whichever is the cross axis.
+* When `flex-direction: row` or default, then the align-items will be from top to bottom
+* However `flex-direction: column` the axis will be interchanged and the align-items will be from left to right
